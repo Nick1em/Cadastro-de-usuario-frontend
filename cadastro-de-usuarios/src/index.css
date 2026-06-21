@@ -1,0 +1,15 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:"Poppins", sans-serif;
+ 
+}
+
+body {
+  min-height: 100vh;
+  width: auto;
+  background: linear-gradient(180deg, #673464 0%, rgba(0, 255, 106, 0.8) 100%)
+  
+}
+
